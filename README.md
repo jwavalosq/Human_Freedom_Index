@@ -8,7 +8,7 @@ Read the story version: https://jwavalosq.github.io/Human_Freedom_Index/
 
 This matters, so I state it up front. The newest edition of the index is the 2025 edition, co-published by the Cato Institute and the Fraser Institute. According to the Fraser Institute summary, that edition uses 87 indicators, covers 165 countries, and its newest data year is 2023.
 
-The country by country numbers in this project are older. The direct 2025 data download from Cato returned a bot check error (HTTP 403) during this build, so the 2025 file could not be used. The numbers here come from the 2018 edition file, which covers 2008 to 2016 for 162 countries. That is a real cut, and it is documented in `BUILD_REPORT.md` and in `data/raw/PROVENANCE.md`. Do not read the charts in this project as a picture of today. Read them as a picture of 2008 to 2016, with 2016 as the latest year.
+The country by country numbers in this project are older. The direct 2025 data download from Cato returned a bot check error (HTTP 403) during this build, so the 2025 file could not be used. The numbers here come from the 2018 edition file, which covers 2008 to 2016 for 162 countries. That is a real cut, and it is documented in [BUILD_REPORT.md](BUILD_REPORT.md) and in [data/raw/PROVENANCE.md](data/raw/PROVENANCE.md). Do not read the charts in this project as a picture of today. Read them as a picture of 2008 to 2016, with 2016 as the latest year.
 
 ## The question I started with
 
