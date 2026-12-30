@@ -2,7 +2,7 @@
 
 I wanted to understand a big idea, freedom, through data. The Human Freedom Index tries to turn that idea into a number from 0 to 10 for each country. I built this project to explain how the index works, to test how its scores line up with money and health outcomes, and to say plainly where the line stops between correlation and causation.
 
-Read the story version: https://jwavalosq.github.io/Human_Freedom_Index/
+Read the story version: [jwavalosq.github.io/Human_Freedom_Index](https://jwavalosq.github.io/Human_Freedom_Index/)
 
 ## Read this first: what year is this, really?
 
